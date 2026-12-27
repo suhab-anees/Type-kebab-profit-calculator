@@ -1,0 +1,15 @@
+<h1>Kebab Profit Calculator</h1>
+Total cost: <input id="cost" type="number"><br>
+Price of one kebab: <input id="price" type="number"><br>
+Kebabs sold: <input id="sold" type="number"><br>
+<button onclick="calc()">Calculate</button>
+<p id="result"></p>
+<script>
+function calc() {
+  let cost = Number(document.getElementById("cost").value);
+  let price = Number(document.getElementById("price").value);
+  let sold = Number(document.getElementById("sold").value);
+  let profit = price * sold - cost;
+  document.getElementById("result").innerText = "Profit (minus means loss): " + profit;
+}
+</script>
